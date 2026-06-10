@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+config/sync-config.json
+data/fallback/*
+data/dashboard/*
+data/audit/*
+!data/fallback/.gitkeep
+!data/dashboard/.gitkeep
+!data/audit/.gitkeep
+*.log

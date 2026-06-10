@@ -1,0 +1,3 @@
+unicommerce_sku,odoo_product_id,odoo_product_name,notes
+SKU001,101,Product A,Bi-directional mapped
+SKU002,102,Product B,Bi-directional mapped

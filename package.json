@@ -1,0 +1,49 @@
+{
+  "name": "unicommerce-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Unicommerce (Uniware) e-commerce operations platform",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "unicommerce-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+    "sync": "tsx sync/cli.ts sync",
+    "sync-stock": "tsx sync/cli.ts sync-stock",
+    "sync-orders": "tsx sync/cli.ts sync-orders",
+    "sync-fulfilments": "tsx sync/cli.ts sync-fulfilments",
+    "sync-returns": "tsx sync/cli.ts sync-returns",
+    "discover": "tsx sync/cli.ts discover",
+    "check": "tsx sync/cli.ts check",
+    "report": "tsx sync/cli.ts report",
+    "schedule": "tsx sync/cli.ts schedule",
+    "health": "tsx sync/cli.ts health"
+  },
+  "keywords": [
+    "unicommerce",
+    "uniware",
+    "mcp",
+    "ecommerce",
+    "wms",
+    "oms"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "csv-parse": "^6.2.1",
+    "csv-stringify": "^6.7.0",
+    "node-cron": "^4.2.1",
+    "xmlrpc": "^1.3.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
